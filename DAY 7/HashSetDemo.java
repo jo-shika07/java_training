@@ -1,0 +1,22 @@
+import java.util.HashSet;
+import java.util.Scanner;
+
+class Main
+{
+public static void main(String args[])
+{  
+Scanner sc=new Scanner(System.in);
+HashSet lst=new HashSet();
+System.out.print("Enter No : ");
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++)
+{
+System.out.print("Enter Elements " + i + " : ");
+lst.add( sc.next());
+}
+
+for(Object o:lst)
+   System.out.println(o.toString());
+}  }
+// HashSet doesn't not allow duplicate elements.
